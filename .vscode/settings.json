@@ -1,0 +1,30 @@
+{
+    // ==== Task Buttons 配置（针对你安装的插件）====
+    "VsCodeTaskButtons.showCounter": true,
+    "VsCodeTaskButtons.tasks": [
+        {
+            "label": "$(tools) Build",
+            "task": "Ninja Build",
+            "tooltip": "编译项目（使用 Ninja）",
+            "color": "default"
+        },
+        {
+            "label": "$(rocket) Flash",
+            "task": "Flash Program",
+            "tooltip": "烧录程序到芯片",
+            "color": "default"
+        },
+        {
+            "label": "$(sync) Build & Flash",
+            "task": "Full Build",
+            "tooltip": "完整构建并烧录",
+            "color": "default"
+        },
+        {
+            "label": "$(trashcan) Clean",
+            "task": "Clean Build",
+            "tooltip": "清理构建目录",
+            "color": "default"
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+E:/32MCU/Graduation_Project/Project/build/CMakeFiles/DEMO.dir
+E:/32MCU/Graduation_Project/Project/build/CMakeFiles/clean_all.dir
+E:/32MCU/Graduation_Project/Project/build/CMakeFiles/edit_cache.dir
+E:/32MCU/Graduation_Project/Project/build/CMakeFiles/rebuild_cache.dir

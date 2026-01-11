@@ -1,0 +1,4 @@
+E:/32MCU/Graduation_Project/Project/Core/Src/sys.c:3:6:WFI_SET	0	static
+E:/32MCU/Graduation_Project/Project/Core/Src/sys.c:8:6:INTX_DISABLE	0	static
+E:/32MCU/Graduation_Project/Project/Core/Src/sys.c:13:6:INTX_ENABLE	0	static
+E:/32MCU/Graduation_Project/Project/Core/Src/sys.c:19:29:MSR_MSP	0	static

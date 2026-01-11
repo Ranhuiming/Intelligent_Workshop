@@ -1,0 +1,15 @@
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:6:6:Get_Command_Buffer	8	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:27:16:Create_Command_Objection	168	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:46:6:Command_AddReadIndex	0	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:58:9:Command_Read	0	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:69:9:Command_GetLength	0	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:82:9:Command_GetRemain	8	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:93:6:Command_Write	32	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:120:6:Command_GetCommand	24	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:188:6:ESP_SendAT	288	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:165:6:ESP_Init	8	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:225:6:ESP_ConnectWiFi	144	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:242:6:ESP_StartTCPServer	8	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:250:6:ESP_UART_StartReceive	8	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:262:6:ESP_SendToPhone	104	static
+E:/32MCU/Graduation_Project/Project/Core/Src/Communication.c:324:6:HAL_UART_RxCpltCallback	8	static

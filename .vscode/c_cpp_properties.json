@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "stm32",
+            "includePath": [
+                "${workspaceFolder}/Core/Inc/",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32F1xx/Include/",
+                "${workspaceFolder}/Drivers/CMSIS/Include/",
+                "${workspaceFolder}/Drivers/STM32F1xx_HAL_Driver/Inc",
+                "${workspaceFolder}/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/HardWare/inc/"
+            ],
+            "defines": [
+                "STM32F103xB",
+                "USE_HAL_DRIVER",
+                "DEBUG"
+            ],
+            "compilerPath": "D:\\ARM_GCC\\arm-gnu-toolchain-14.3.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe",
+            "intelliSenseMode": "windows-gcc-arm",
+            "cStandard": "c99",
+            "cppStandard": "c++98"
+        }
+    ],
+    "version": 4
+}
